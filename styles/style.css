@@ -1,0 +1,1369 @@
+/* surface plane:
+1. video op pauze
+2. halloween thema
+3. invalid/valid states
+4. lettertype aanpassen
+5. prefers-reduced motion
+ */
+
+*::after,
+*::before {
+	box-sizing: border-box;
+
+}
+
+:root {
+	/* startje */
+	/* --color-text:#111;
+    --color-background:#eee; */
+	/* de kleuren */
+
+	/* text en achtergronden */
+	--color-text: black;
+	--color-background: #fff4EB;
+
+
+	/* main colors */
+	--color-primary: #E74415;
+	--color-secondary: #224c3e;
+	--color-background: #fff4EB;
+	--color-dark: black;
+	--color-light: #FFF4EB;
+	--color-accent: #93b390;
+	--color-table-bg: #194738;
+
+	/* de font sizes en de line heights */
+	--font-size-h1: 2.6em;
+	--font-size-h2: 1.8em;
+	--font-size-h3: 1.3em;
+	--font-size-h4: 0.9em;
+	--font-size-p: 1em;
+	--line-height-p: 1.6;
+
+	/* afstand tussen de elementen */
+	--spacing-small: 0.5em;
+	--spacing-medium: 1em;
+	--spacing-large: 3em;
+
+
+	/* border-radius */
+	--radius-small: 0.3em;
+	--radius-medium: 0.7em;
+	--radius-large: 1.5em;
+}
+
+body.halloween {
+	--color-text: #FFD700;
+	--color-primary: #FF7518;
+	--color-secondary: #2E2B2B;
+	--color-background: #1A0D00;
+	--color-accent: #FFB347;
+	--color-text: #FFD700;
+	--color-dark: black;
+	--color-light: #FFD700;
+	--color-p: #FFD700;
+	--color-h1-h2-h3: #FFD700;
+	--color-link: #FFB347;
+}
+
+
+
+
+/* stnadaard de spin verbergen */
+.halloween-spider {
+	display: none;
+}
+
+/* alleen de spin tonen in het halloween thema */
+body.halloween .halloween-spider {
+	display: block;
+}
+
+body.halloween .contact-section,
+body.halloween .team {
+	color: var(--color-dark);
+}
+
+body.halloween p {
+	color: var(--color-p);
+}
+
+.contact-section {
+	background-color: var(--color-accent);
+}
+
+
+
+body.halloween h1,
+body.halloween h2,
+body.halloween h3 {
+	color: var(--color-h1-h2-h3) !important;
+}
+
+body.halloween blockquote,
+body.halloween .quote {
+	color: var(--color-light);
+}
+
+body.halloween a {
+	color: var(--color-link);
+}
+
+/* tabellen leesbaarheid */
+body.halloween table,
+body.halloween td,
+body.halloween th {
+	color: var(--color-light);
+}
+
+body.halloween .footer-nav li a {
+	color: var(--color-dark);
+}
+
+body.halloween .button-primary {
+	background-color: var(--color-primary);
+	color: var(--color-dark);
+}
+
+
+
+
+
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "Inter", sans-serif;
+	font-family: "Inter", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-weight: 200;
+	display: flex;
+	justify-content: center;
+	text-align: left;
+	font-family: "Lora", serif;
+	gap: 0.5em;
+
+}
+
+img {
+	max-width: 110%;
+}
+
+p {
+	font-family: "Inter", sans-serif;
+	padding: 0;
+	display: flex;
+	text-align: left;
+	line-height: var(--line-height-p);
+	padding-top: 0;
+}
+
+a {
+	text-decoration: none;
+	border-radius: var(--radius-large);
+	margin: var(--spacing-medium);
+	font-family: "Inter", sans-serif;
+	display: inline-block;
+	padding-bottom: 2.0em;
+	padding: 0.8em;
+
+}
+
+.button-primary {
+	background-color: var(--color-primary);
+	color: var(--color-light);
+}
+
+.button-hamburgermenu {
+	display: flex;
+	justify-content: center;
+	text-decoration: none;
+	color: var(--color-light);
+	background-color: var(--color-primary);
+	border-radius: var(--radius-large);
+}
+
+.button-secundary {
+	background-color: var(--color-secondary);
+	color: var(--color-light);
+}
+
+.button-background {
+	background-color: var(--color-background);
+	color: var(--color-dark);
+}
+
+.theme-switcher button {
+	padding: 0.6em 1.2em;
+	border-radius: var(--radius-medium);
+	font-size: var(--font-size-p);
+	margin: var(--spacing-small);
+	cursor: pointer;
+}
+
+.theme-switcher button:active {
+	transform: scale(0.95);
+}
+
+body.halloween .halloween-fall {
+	display: block;
+}
+
+.halloween-fall {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	pointer-events: none;
+	overflow: hidden;
+	z-index: 9999;
+}
+
+.halloween-fall span {
+	position: absolute;
+	top: -50px;
+	font-size: 2em;
+	animation: fall linear infinite;
+	opacity: 0.8;
+}
+
+.halloween-fall span:nth-child(1) {
+	left: 5%;
+	animation-duration: 6s;
+	animation-delay: 0s;
+}
+
+.halloween-fall span:nth-child(2) {
+	left: 20%;
+	animation-duration: 8s;
+	animation-delay: 1s;
+}
+
+.halloween-fall span:nth-child(3) {
+	left: 35%;
+	animation-duration: 7s;
+	animation-delay: 0.5s;
+}
+
+.halloween-fall span:nth-child(4) {
+	left: 50%;
+	animation-duration: 9s;
+	animation-delay: 1.2s;
+}
+
+.halloween-fall span:nth-child(5) {
+	left: 65%;
+	animation-duration: 5s;
+	animation-delay: 0.3s;
+}
+
+.halloween-fall span:nth-child(6) {
+	left: 80%;
+	animation-duration: 8s;
+	animation-delay: 0.7s;
+}
+
+.halloween-fall span:nth-child(7) {
+	left: 90%;
+	animation-duration: 6s;
+	animation-delay: 0.9s;
+}
+
+@keyframes fall {
+	0% {
+		transform: translateY(0) rotate(0deg);
+	}
+
+	100% {
+		transform: translateY(100vh) rotate(360deg);
+	}
+}
+
+
+body.halloween .halloween-spider {
+	position: fixed;
+	top: 50px;
+	left: 70%;
+	font-size: 5.5em;
+	z-index: 9999;
+	pointer-events: none;
+	animation: spider-swing 2s ease-in-out infinite alternate;
+}
+
+
+body.halloween .halloween-spider::before {
+	content: '';
+	position: absolute;
+	top: -50px;
+	left: 50%;
+	transform: translateX(-50%);
+	width: 2px;
+	height: 90px;
+	background-color: white;
+}
+
+@keyframes spider-swing {
+	0% {
+		transform: rotate(-5deg);
+	}
+
+	50% {
+		transform: rotate(5deg);
+	}
+
+	100% {
+		transform: rotate(-5deg);
+	}
+}
+
+
+#btn-halloween {
+	background-color: var(--color-primary);
+	color: var(--color-light);
+}
+
+#btn-normal {
+	background-color: var(--color-secondary);
+	color: var(--color-light);
+}
+
+body.halloween #btn-halloween {
+	background-color: var(--color-primary);
+	--color-text: #FFD700;
+
+}
+
+body.halloween #btn-normal {
+	background-color: var(--color-secondary);
+	color: var(--color-light);
+}
+
+body.halloween .contact-section h2 {
+	color: var(--color-dark) !important;
+}
+
+
+body.halloween .contact-section p {
+	color: var(--color-dark) !important;
+}
+
+body.halloween .slider-2 h2 {
+	color: var(--color-dark) !important;
+}
+
+
+body.halloween .slider-2 p {
+	color: var(--color-dark) !important;
+}
+
+
+
+
+/* states en interacties */
+/* buttons */
+
+.button-primary,
+.button-secundary {
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button-primary:hover,
+.button-secundary:hover {
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.button-primary:active,
+.button-secundary:active {
+	transform: scale(0.97);
+}
+
+input:focus,
+textarea:focus {
+	outline: none;
+	border-color: var(--color-primary);
+}
+
+/*********************/
+/* CUSTOM PROPERTIES */
+/*********************/
+
+
+/****************/
+/* JOUW STYLING */
+/****************/
+
+/* jouw code */
+
+#homeVideo {
+	position: absolute;
+	bottom: 2em;
+	right: 2em;
+	z-index: 10;
+	font-size: 0.5em;
+	cursor: pointer;
+	padding: 1em 1em;
+	border: none;
+	border-radius: 0.9em;
+	background-color: var(--color-primary);
+	color: var(--color-light);
+
+}
+
+/* Bron: chatgpt
+Prompt: 'Hoe kan ik het beste een video laten afspelen in een loop en op de video tekst en linkjes zetten? */
+.home-video {
+	position: relative;
+	min-height: 100vh;
+	display: grid;
+	place-items: center;
+	text-align: center;
+	overflow: hidden;
+}
+
+
+.home-video h1 {
+	font-size: var(--font-size-h1);
+	padding-left: 0.5em;
+	color: var(--color-light);
+}
+
+.home-video video {
+	position: absolute;
+	inset: 0;
+	height: 100%;
+	object-fit: cover;
+	z-index: -2;
+	filter: brightness(50%);
+}
+
+.home-video p {
+	padding: 1.0em;
+	padding-top: 0;
+	color: var(--color-light);
+}
+
+
+
+
+
+.over-ons img {
+	position: absolute;
+	inset: 0;
+	height: 100%;
+	object-fit: cover;
+	z-index: -2;
+	filter: brightness(50%);
+
+}
+
+.over-ons2 h1 {
+	position: absolute;
+	top: 70%;
+	left: 30%;
+	transform: translate(-50%, -50%);
+	text-align: center;
+	padding: var(--spacing-medium);
+	color: var(--color-background);
+	font-size: var(--font-size-h1);
+
+}
+
+
+
+.slider-2 {
+	padding: var(--spacing-large) var(--spacing-medium);
+	background-color: var(--color-accent);
+}
+
+.cards {
+	display: flex;
+	gap: var(--spacing-medium);
+	overflow: auto;
+	scroll-snap-type: x mandatory;
+	-webkit-overflow-scrolling: touch;
+
+}
+
+.cards article {
+	display: flex;
+	flex: 0 0 auto;
+	scroll-snap-align: start;
+	border-radius: var(--radius-medium);
+	padding: 1em;
+	background-color: var(--color-secondary);
+	color: var(--color-dark);
+	text-align: center;
+
+}
+
+.cards article img {
+	height: 40vh;
+	object-fit: cover;
+	width: 100%;
+}
+
+.team {
+	position: relative;
+	text-align: center;
+	color: var(--color-light);
+}
+
+.quotes-section {
+	width: 87%;
+	padding-top: 0;
+	position: relative;
+	text-align: center;
+	padding: 6em 1em;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.6em;
+	font-style: italic;
+	font-weight: 100;
+	font-family: "Lora", serif;
+	color: var(--color-background);
+	line-height: var(--line-height-p);
+
+}
+
+.quotes-logo {
+	width: 30%;
+	margin-bottom: var(--spacing-medium);
+	padding-top: 0;
+	margin: 0;
+}
+
+
+
+.quotes-section h4 {
+	font-size: 0.6em;
+	color: var(--color-background);
+	margin-bottom: var(--spacing-small);
+	position: relative;
+	z-index: 1;
+}
+
+.quotes-section .background {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	filter: brightness(40%);
+	z-index: 0;
+}
+
+.quotes-section blockquote,
+.quotes-section .quote-author,
+.quotes-logo {
+	position: relative;
+	color: var(--color-background);
+	z-index: 1;
+
+}
+
+.quotes-section .quote-author {
+	font-size: 0.5em;
+}
+
+/* bron: chatgpt
+Prompt: Hoe maak ik een 'bar' die tekst bevat en in een loop loopt bovenaan de pagina? */
+.top-bar {
+	position: sticky;
+	top: 0;
+	width: 100%;
+	height: 2.5em;
+	overflow: hidden;
+	background-color: var(--color-secondary);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	color: var(--color-light);
+	font-size: small;
+	background-size: 200% 100%;
+	z-index: 1100;
+
+}
+
+.navbar {
+	position: sticky;
+	top: 2.0em;
+	left: 0;
+	right: 0;
+	height: 11vh;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0.3em;
+	background-color: var(--color-background);
+	z-index: 1000;
+}
+
+.navbar img {
+	position: sticky;
+	width: 30%;
+}
+
+@keyframes move-bar {
+	0% {
+		background-position: 0% 0%;
+	}
+
+	100% {
+		background-position: 200% 0%;
+	}
+}
+
+.ticker {
+	display: inline-block;
+	white-space: nowrap;
+	padding-left: 100%;
+	animation: ticker 65s linear infinite;
+}
+
+@keyframes ticker {
+	0% {
+		transform: translateX(0%);
+	}
+
+	100% {
+		transform: translateX(-100%);
+	}
+}
+
+/* Bron:chatgpt, hulp van studenassistentes
+prompt: 'ik wil een hamburger menu maken met twee streepjes die open klapt en ook weer dichtkan met een kruisje. Kan je mij uitleggen hoe dat zou moeten? */
+.hamburger {
+	display: none;
+	flex-direction: column;
+	justify-content: space-between;
+	width: 30px;
+	height: 20px;
+	border: none;
+	cursor: pointer;
+	padding: 0;
+	position: relative;
+	z-index: 2000;
+
+}
+
+.hamburger .line {
+	display: block;
+	width: 100%;
+	height: 4px;
+	background: var(--color-dark);
+	transition: all 0.3s ease;
+}
+
+.mobile-menu.active {
+	display: flex;
+}
+
+.hamburger.active .top {
+	transform: rotate(45deg) translateY(8px);
+}
+
+.hamburger.active .bottom {
+	transform: rotate(-45deg) translateY(-8px);
+}
+
+.mobile-menu {
+	display: none;
+	flex-direction: column;
+	position: fixed;
+	transition: opacity 0.3s ease;
+	background-color: var(--color-secondary);
+	height: 100%;
+	top: 3em;
+	left: 0;
+	width: 100%;
+	z-index: 3000;
+}
+
+.mobile-menu ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.mobile-menu ul li a {
+	color: var(--color-light);
+	padding: 1em 2em;
+	display: block;
+}
+
+.mobile-menu.active {
+	display: flex;
+}
+
+@media (max-width: 768px) {
+	.hamburger {
+		display: flex;
+	}
+}
+
+.close-menu {
+	position: absolute;
+	top: 1em;
+	right: 1em;
+	font-size: 1.2em;
+	color: var(--color-light);
+	background: none;
+}
+
+
+.cards-slider {
+	color: var(--color-light);
+	background-color: var(--color-secondary);
+	padding-top: 2.5em;
+	padding-left: 1em;
+
+}
+
+.cards-slider>section {
+	display: flex;
+	gap: 1em;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	-webkit-overflow-scrolling: touch;
+	padding-bottom: 5em;
+	margin-left: 1em;
+	margin-right: 0.6em;
+}
+
+.cards-slider article {
+	display: flex;
+	flex: 0 0 auto;
+	scroll-snap-align: start;
+	justify-content: center;
+	flex-direction: column;
+	align-items: center;
+	padding: 0.5em 1em;
+	border: var(--color-light);
+	border-radius: var(--radius-medium);
+	height: 20vh;
+	color: var(--color-light);
+	background-color: #296652;
+	font-size: 1em;
+}
+
+.cards-slider article img {
+	width: 2.4em;
+}
+
+.cards-slider article a {
+	color: var(--color-light);
+}
+
+.cards-slider h2 {
+	color: var(--color-background);
+	padding: 0.5em;
+	margin: 0;
+	font-size: var(--font-size-h2);
+}
+
+/* Voor specifieke styling voor e schuingedrukte regel */
+.cards-slider p.schuingedrukt {
+	color: var(--color-light);
+	/* margin-left: 1.5em; */
+	font-style: italic;
+	text-align: center;
+}
+
+
+section:nth-of-type(8) {
+	background-color: var(--color-background);
+	padding: 1.2em;
+	overflow: hidden;
+}
+
+section:nth-of-type(4) section,
+section:nth-of-type(8) section {
+	display: flex;
+	width: 100%;
+	gap: 1em;
+	overflow-x: auto;
+	scroll-snap-type: x mandatory;
+	-webkit-overflow-scrolling: touch;
+	box-sizing: border-box;
+}
+
+section:nth-of-type(4) article,
+section:nth-of-type(8) article {
+	flex: 0 0 auto;
+	width: 100%;
+	max-width: 25em;
+	scroll-snap-align: start;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: space-between;
+	border-radius: 0.7em;
+	border: var(--color-secondary);
+	padding: var(--spacing-medium);
+	box-sizing: border-box;
+	box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+section:nth-of-type(8) article {
+	background-color: var(--color-background);
+}
+
+section:nth-of-type(4) article {
+	background-color: var(--color-accent);
+}
+
+section:nth-of-type(4) article a {
+	color: var(--color-dark);
+	margin-left: 0;
+	padding-left: 0;
+}
+
+
+/*Door het pijltje wordt alleen de directe link aangesproken. De 'lees meer' link zit binnen de articles dus wordt niet gepakt.*/
+section:nth-of-type(8)>a {
+	background-color: var(--color-secondary);
+	color: var(--color-light);
+	border-radius: 1.5em;
+	padding: 0.8em 1.2em;
+	margin: 3em auto 2em;
+}
+
+section:nth-of-type(8) h2 {
+	font-size: var(--font-size-h2);
+}
+
+section:nth-of-type(8) article a {
+	margin-top: auto;
+	color: var(--color-dark);
+}
+
+section:nth-of-type(8) img {
+	width: 100%;
+	object-fit: cover;
+	border-radius: 0.3em;
+	margin-bottom: 0.7em;
+	height: 16em;
+}
+
+section:nth-of-type(4) h2 {
+	font-size: var(--font-size-h2);
+	display: flex;
+	text-align: center;
+	color: var(--color-dark);
+}
+
+
+section:nth-of-type(4) h4,
+section:nth-of-type(8) h4 {
+	margin: 0.3em 0;
+	font-size: var(--font-size-h4);
+	color: var(--color-dark);
+	padding: 0;
+}
+
+footer {
+	background-color: var(--color-secondary);
+	color: var(--color-light);
+}
+
+footer img {
+	width: 100%;
+	max-width: 16em;
+	height: auto;
+	border-radius: 0.6em;
+	margin-top: 1.4em;
+}
+
+footer h3 {
+	font-size: var(--font-size-h3);
+	display: flex;
+	justify-content: left;
+	margin-left: 0.5em;
+	color: var(--color-background);
+}
+
+footer h2 {
+	font-size: var(--font-size-h2);
+	margin-left: 0.4em;
+	color: var(--color-background);
+}
+
+footer ul {
+	list-style: none;
+	align-items: self-start;
+	line-height: 1.9;
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	flex-direction: column;
+
+}
+
+footer ul li {
+	display: flex;
+	flex-direction: column;
+
+}
+
+footer ul li a {
+	color: var(--color-light);
+	font-size: 0.5em;
+}
+
+
+footer p {
+	font-family: "Inter", sans-serif;
+	color: var(--color-background);
+	margin-left: 1.0em;
+}
+
+/* form inputs */
+input,
+textarea,
+button {
+	font-family: "Inter", sans-serif;
+	font-size: var(--font-size-p);
+
+}
+
+
+/* Bron: Chatgpt en Youtube: https://www.youtube.com/watch?v=dK27jWKtJxs&t=355s
+Prompt chatgpt: 'hoe kan ik in html een tabel maken waar ook echt input kan doen?
+Prompt youtube: "tabel maken css en html' */
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+	width: 90%;
+}
+
+form input,
+textarea {
+	border-radius: var(--radius-medium);
+	padding: var(--spacing-medium);
+	background-color: var(--color-accent);
+}
+
+.contact-section {
+	padding: 3em 1em;
+	background: none;
+	color: var(--color-dark);
+}
+
+/* footer input,
+footer textarea {
+	padding: 1.0em;
+	border-radius: 1em;
+	color: var(--color-dark);
+	font-size: 1em;
+	background-color: var(--color-accent);
+
+} */
+
+.footer-nav {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 0.5em 1em;
+	list-style: none;
+	padding: 1em;
+	margin: 0;
+	
+}
+
+.footer-nav li a {
+	margin: 0;
+	font-size: var(--font-size-p);
+}
+
+footer img {
+	width: 45%;
+	padding-left: var(--spacing-medium);
+}
+
+table {
+	width: 90%;
+	border-collapse: collapse;
+	background: var(--color-table-bg);
+	border-radius: var(--radius-small);
+	margin: 1em;
+	border: var(--color-background);
+	color: var(--color-background);
+	overflow: hidden;
+}
+
+tr {
+	border-bottom: 0.1em solid var(--color-dark);
+}
+
+tr:last-child {
+	border-bottom: none;
+}
+
+td {
+	padding: 1em;
+	font-size: medium;
+}
+
+td:first-child {
+	text-align: left;
+}
+
+td:last-child {
+	text-align: right;
+}
+
+tr:first-child td {
+	background: rgba(225, 255, 225, 0.12);
+}
+
+/*meeste css hieronder is van de pagina 'over ons'*/
+.over-ons {
+	padding: var(--spacing-large);
+	text-align: center;
+	background-color: var(--color-background);
+}
+
+.over-ons2 img {
+	width: 100%;
+	height: 60vh;
+	object-fit: cover;
+	filter: brightness(50%);
+}
+
+.schuingedrukt {
+	font-style: italic;
+	margin-left: 1.5em;
+	display: block;
+}
+
+.sociale-werkplek {
+	background-color: var(--color-background);
+}
+
+.team,
+.sociale-werkplek,
+.intro-section,
+section:nth-of-type(6),
+.faciliteiten,
+.café {
+	padding-top: 3.5em;
+	padding-bottom: 3em;
+}
+
+
+.team p,
+.sociale-werkplek p,
+.intro-section p,
+section:nth-of-type(6) p,
+.faciliteiten p,
+.café p {
+	font-size: var(--font-size-p);
+	line-height: var(--line-height-p);
+	margin: 0;
+	padding: var(--spacing-medium);
+	text-align: left;
+}
+
+.intro {
+	padding: var(--spacing-large) var(--spacing-medium);
+	text-align: center;
+	background-color: var(--color-background);
+}
+
+.café {
+	background-color: var(--color-secondary);
+	color: var(--color-background);
+}
+
+
+.intro-section {
+	background-color: var(--color-background);
+}
+
+.intro-section h1,
+.intro h1,
+.sociale-werkplek h1,
+.faciliteiten h1,
+.team h1,
+.café h1,
+section:nth-of-type(6) h1,
+.geschiedenis h1 {
+	display: flex;
+	justify-content: flex-start;
+	font-size: var(--font-size-h1);
+	margin: 0;
+	padding-left: 0.3em;
+}
+
+.ruiterhuys img,
+.intro-section img,
+.sociale-werkplek img,
+.faciliteiten img,
+.team img,
+.café img,
+.intro img {
+	display: block;
+	width: 80%;
+	max-height: 50vh;
+	border-radius: var(--radius-medium);
+	object-fit: cover;
+	margin: 0 auto 1em auto;
+
+}
+
+.team {
+	background-color: var(--color-accent);
+}
+
+.team h1 {
+	color: var(--color-dark);
+}
+
+.team p {
+	color: var(--color-dark);
+}
+
+.faciliteiten {
+	background-color: var(--color-background);
+
+}
+
+.ruiterhuys {
+	background-color: var(--color-background);
+}
+
+.geschiedenis-slider {
+	overflow-x: auto;
+	display: flex;
+	gap: var(--spacing-medium);
+	padding-bottom: var(--spacing-large);
+}
+
+.geschiedenis {
+	background-color: var(--color-secondary);
+	padding-top: 1.5em;
+}
+
+.geschiedenis p {
+	margin: 1.5em;
+	color: var(--color-light);
+}
+
+.geschiedenis h1 {
+	display: flex;
+	justify-content: center;
+	font-size: var(--font-size-h1);
+	margin: 1em;
+	color: var(--color-light);
+}
+
+.intro img {
+	padding-top: 0;
+	margin-top: 0;
+}
+
+.slides {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-small);
+	animation: slide 35s infinite linear;
+
+}
+
+.slides img {
+	flex: 0 0 5em;
+	height: 25em;
+	border-radius: 1.5em;
+	object-fit: cover;
+}
+
+@keyframes slide {
+	from {
+		transform: translateX(0);
+	}
+
+	to {
+		transform: translateX(-100%);
+	}
+}
+
+/* Bron: Chatgpt
+Prompt: 'ik wil prefers-reduced-motion toevoegen aan mijn pagina's. Hoe kan ik dat het beste doen? */
+/* prefers-reduced-motion. Dit schakelt animaties en transitions uit voor gebruikers die dat aangeven */
+@media (prefers-reduced-motion:reduce) {
+
+	/* Algemeen. Dit schakelt alle animaties en transities uit */
+	*,
+	*::before,
+	*::after {
+		animation: none !important;
+		transition: none !important;
+	}
+
+
+	.home-video video {
+		animation: none !important;
+		filter: brightness(50%) !important;
+	}
+
+	.ticker {
+		animation: none !important;
+		transform: translateX(0%) !important;
+		padding-left: 0 !important;
+	}
+
+	.slides {
+		animation: none !important;
+		transform: translateX(0) !important;
+	}
+
+	.button-primary:hover,
+	.button-secundary:hover {
+		box-shadow: none !important;
+	}
+
+	.button-primary:active,
+	.button-secundary:active {
+		transform: none !important;
+	}
+}
+
+.contact-section {
+	background-color: var(--color-accent);
+}
+
+.contact-images {
+	display: flex;
+	flex-direction: column;
+	gap: var(--spacing-medium);
+	width: 50%;
+	box-sizing: border-box;
+}
+
+.foto-links,
+.foto-rechts {
+	flex: 2;
+	width: 100%;
+	object-fit: cover;
+	border-radius: var(--radius-medium);
+}
+
+.foto-rechts {
+	flex: 1;
+}
+
+.contact-content h2 {
+	margin-top: 0;
+	font-size: var(--font-size-h2);
+
+}
+
+.contact-section button {
+	background-color: var(--color-secondary);
+	color: var(--color-light);
+	padding: var(--spacing-medium);
+	border-radius: var(--spacing-medium);
+	margin: var(--spacing-small);
+
+}
+
+.contact-section p {
+	color: var(--color-dark);
+}
+
+/* Default style */
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+	border: 2px solid #ccc;
+	background-color: #f8f8f8;
+	border-radius: var(--radius-medium);
+	padding: 1em;
+	margin-left: 2em;
+}
+
+/* focus style */
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+	border-color: var(--color-primary);
+}
+
+/* valid  */
+.contact-form input:valid,
+.contact-form textarea:valid {
+	border-color: green;
+	background-color: rgb(197, 230, 197);
+}
+
+.contact-form input.invalid,
+.contact-form textarea.invalid,
+.contact-form select.invalid {
+	border-color: rgb(170, 6, 6);
+	background-color: rgb(240, 167, 167);
+}
+
+.contact-form button {
+	border-radius: var(--radius-medium);
+	background-color: var(--color-primary);
+	color: var(--color-background);
+	padding: 1em;
+	margin-left: 1.3em;
+
+}
+
+#categorie {
+	margin-left: 2.5em;
+}
+
+.social-icons {
+	padding: 0;
+	margin: 0;
+	margin-left: 1em;
+}
+
+.social-icons a {
+	display: inline-block;
+	font-size: 1em;
+	color: var(--color-light);
+	margin: 0.5em;
+	padding: 0.6em;
+	text-decoration: none;
+	border: solid var(--color-light);
+}
+
+.font-controls {
+	display: flex;
+	gap: 0.5em;
+	position: fixed;
+	bottom: 1em;
+	right: 2em;
+	z-index: 5000;
+}
+
+.font-controls button {
+	background-color: var(--color-secondary);
+	color: var(--color-light);
+	border: none;
+	padding: 0.4em 0.7em;
+	border-radius: 0.4em;
+	cursor: pointer;
+	font-weight: bold;
+	transition: 0.3s;
+}
+
+.font-controls button.active {
+	background: var(--color-primary);
+	transform: scale(1.1);
+}

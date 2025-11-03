@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="author" content="jouw naam">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Stal Groenendaal</title>
+	<link href="styles/style.css" rel="stylesheet">
+	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+		rel="stylesheet">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+		rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+	<!-- bron van chatgpt voor html en stukje css -->
+	<link rel="stylesheet" href="https://chatgpt.com/share/69090fb3-4a1c-8009-bff6-7255dbd1fc00">
+	<div class="halloween-fall">
+		<span>🎃</span>
+		<span>👻</span>
+		<span>🧟</span>
+		<span>💀</span>
+		<span>🖤</span>
+		<span>🩸</span>
+	</div>
+
+	<div class="halloween-spider">🕷️</div>
+	<div class="top-bar">
+		<div class="ticker">
+			Wij zijn een landelijke FNRS ruitersportcentrum met 5 sterren!
+			Welkom bij Stal Groenendaal - Liefde voor paarden en sport, sinds 1854
+			Wij zijn een landelijke FNRS ruitersportcentrum met 5 sterren!
+			Welkom bij Stal Groenendaal - Liefde voor paarden en sport, sinds 1854
+			Wij zijn een landelijke FNRS ruitersportcentrum met 5 sterren!
+			Welkom bij Stal Groenendaal - Liefde voor paarden en sport, sinds 1854
+			Wij zijn een landelijke FNRS ruitersportcentrum met 5 sterren!
+		</div>
+	</div>
+
+	<nav class="navbar">
+		<img src="images/stalgroenendaal_logo.svg" alt="Logo van stal groenendaal">
+		<button class="hamburger" aria-label="Menu" aria-expanded="false">
+			<span class="line top"></span>
+			<span class="line bottom"></span>
+		</button>
+		<div class="mobile-menu">
+			<button class="close-menu" aria-label="Sluit menu">x</button>
+			<ul>
+				<li><a href="Home">Home</a></li>
+				<li><a href="overons.html" target="_blank">Over ons</a></li>
+				<li><a href="#">Manege</a></li>
+				<li><a href="#">Pension</a></li>
+				<li><a href="#">Events</a></li>
+				<li><a href="#">Contact</a></li>
+			</ul>
+			<a href="#" class="button-hamburgermenu">Reserveren</a>
+		</div>
+	</nav>
+	<div class="theme-switcher">
+		<button id="btn-halloween">Halloween thema</button>
+		<button id="btn-normal">Standaard thema</button>
+	</div>
+
+	<!-- bron chatgpt voor de surface plane functie lettertype grootte aanpassen -->
+	<link rel="stylesheet" href="https://chatgpt.com/share/69090e59-8324-8009-bd7d-410bd02761f9">
+	<div class="font-controls">
+		<button data-size="small">A</button>
+		<button data-size="normal" class="active">A</button>
+		<button data-size="large">A+</button>
+	</div>
+
+
+	<!-- bron chatgpt om de video op pauze te kunnen zetten -->
+	<link rel="stylesheet" href="https://chatgpt.com/share/69091354-7008-8009-9956-c97af2ad5d7b">
+
+	<section class="home-video">
+		<video autoplay muted loop playsinline>
+			<source src="movie/Header-video3-copy.mp4" type="video/mp4">
+		</video>
+		<h1>Waar passie voor paarden en traditie samenkomen</h1>
+		<p>Welkom bij stal groenendaal, dé plek voor paardenliefhebbers in de regio Amersfoort. Wij zijn trots op
+			ons familiebedrijf, dat ruiters van elk niveau een warm thuis biedt. Of je nu net begint, of al jaren in
+			het zadel zit, wij hebben voor ieder wat wils. </p>
+		<div class="button-container">
+			<a href="#" class="button-background">Kijk verder</a>
+			<a href="#" class="button-primary">Inschrijven</a>
+		</div>
+		<button id="homeVideo" class="button-background">Pauzeer</button>
+	</section>
+
+	<section class="intro-section">
+		<img src="images/foto_slide2.jpg"
+			alt="Meerdere ruiters aan het rijden in de bak, met in het midden een hindernis die wordt klaargezet voor de ruiters.">
+		<p class="schuingedrukt">--Een veelzijdig ruitersportcentrum</p>
+		<h1>Van manege tot pension, concoursen tot baanverhuur.</h1>
+		<p>Met onze mooie faciliteiten, onze toewijding aan het welzijn van de paarden en ruiteropleiding voor
+			beginners en gevorderden, staat ons ruitersportcentrum garant voor kwaliteit. Bij Stal Groenendaal gaan
+			sportiviteit, plezier en liefde voor paarden hand in hand.</p>
+		<a href="#" class="button-secundary">Onze manege</a>
+		<a href="#" class="button-primary">Reserveer les of rijbaan</a>
+	</section>
+
+	<!-- Bron: https://www.youtube.com/watch?v=9X1p69BSp-k
+	 Prompt: slider maken html css -->
+	<section class="cards-slider">
+		<p class="schuingedrukt"> -- Voor ieder wat wils</p>
+		<h2> Stal Groenendaal heeft het</h2>
+
+		<!--dit is de caroussel-->
+		<section>
+			<article>
+				<img src="images/cap_foto.svg" alt="Een grijze soort getekende afbeelding van een cap">
+				<a href="#">Ruiteropleiding voor jong en oud</a>
+			</article>
+
+			<article>
+				<img src="images/hoefijzer.svg" alt="Een grijze soort getekende afbeelding van een hoefijzer">
+				<a href="#">Moderne faciliteiten</a>
+			</article>
+
+			<article>
+				<img src="images/stalling.svg" alt="Een grijze soort getekende afbeelding van een stal van een paard">
+				<a href="#">Pensionstalling</a>
+			</article>
+
+			<article>
+				<img src="images/wedstrijden_prijzen.svg"
+					alt="Een grijze soort getekende afbeelding van een gewonnen beker van een wedstrijd">
+				<a href="#">Spring- en dressuurconcoursen</a>
+			</article>
+
+			<article>
+				<img src="images/ruiterhuys.svg" alt="Een grijze soort getekende afbeelding van een paardrij jas">
+				<a href="#">Ruiterhuys op het terrein</a>
+			</article>
+
+			<article>
+				<img src="images/etenendrinken.svg"
+					alt="Een grijze soort getekende afbeelding van een drankje en een hamburger">
+				<a href="#">Hapje of drinken in het Café Groenendaal</a>
+			</article>
+		</section>
+	</section>
+
+
+	<!-- Bron: https://www.youtube.com/watch?v=9X1p69BSp-k
+	 Prompt: slider maken html css -->
+	<section class="slider-2">
+		<p class="schuingedrukt">- Waarom jij kiest voor Stal Groenendaal</p>
+		<h2>Dé plek voor paardenliefhebbers</h2>
+		<div class="cards">
+			<article>
+				<img src="images/foto_slide1.jpg"
+					alt="Paard van dichtbij in de rijbak met op de achtergrond de instructrice en nog andere ruiters">
+				<h3>Evaren en gepassioneerde instructeurs</h3>
+				<p>Onze ruiteropleiding wordt verzorgt door ervaren, ORUN gecerficieerde instructeurs die niet alleen
+					techniek beheersen, maar ook een passie hebben voor paarden en ze goed begrijpen.</p>
+				<a href="#"> Boek een les</a>
+			</article>
+			<article>
+				<img src="images/foto_paard.jpg"
+					alt="Meerdere ruiters aan het rijden in de bak, met in het midden een hindernis die wordt klaargezet voor de ruiters">
+				<h3>Overdekte rijbanen en springtuin</h3>
+				<p>Rijd comfortabel, het hele jaar door. Onze lessen vinden plaats in ruimte, moderne binnen- en
+					buitenrijbanen. Ook is onze springtuin van 4500m2 te reserveren voor training.</p>
+				<a href="#"> Reserveer een rijbaan</a>
+			</article>
+
+			<article>
+				<img src="images/foto_slide3.jpg" alt="Tiener meisje die op een paard zit en glimlacht">
+				<h3>Focus op plezier en veiligheid</h3>
+				<p>Veiligheid staat bij ons voorop. Onze paarden zijn goed getraind en afgestemd op het niveau van elke
+					ruiter. Daarnaast zorgen we ervoor dat elke les niet alleen leerzaam, maar ook leuk is!</p>
+				<a href="#">Naar de manege</a>
+			</article>
+			<article>
+				<img src="images/foto_slide4.jpg"
+					alt="Een vrouw glimlachend met haar paard op de foto. Het paard heeft een deken op ">
+				<h3>Flexibele lesopties</h3>
+				<p>Bij Stal Groenendaal kun je kiezen uit groepslessen of privélessen, afhankelijk van je voorkeur en
+					leerstijl. We bieden flexibele lesuren die passen bij jouw schema.</p>
+				<a href="#"> Nu boeken</a>
+			</article>
+			<article>
+				<img src="images/foto_slide5.jpg"
+					alt="Twee ruiters, de ene op een bruine pony en de ander op een witte pony stappend in de bak aan het kletsen.">
+				<h3>Combinatie van sport en ontspanning</h3>
+				<p>Of je nu opzoek bent naar recreatief rijden of je doelen in de sport wilt bereiken, wij bieden de
+					juiste mix van onstpanning en sportieve uitdaging. Net wat jij wilt!</p>
+				<a href="#"> Plan jouw les</a>
+			</article>
+		</div>
+	</section>
+
+	<section class="quotes-section">
+		<img src="images/achtergrond_tekst.jpg" alt="Klein meisje op een paard met haar rug naar de camera toe"
+			class="background">
+		<img src="images/paard_boom_logo.png" alt="Logo van Stal Groenendaal met een paard en een boom"
+			class="quotes-logo">
+		<div>
+			<h4>Wat onze bezoekers zeggen</h4>
+			<blockquote>
+				"Stal Groenendaal heeft een ontzettend fijne manege met een gezellige, gemoedelijke sfeer. Onze
+				dochter gaat er altijd met heel veel plezier naartoe, en ik ga zelf ook graag mee. Ze rijdt er nu
+				twee jaar, en in die tijd is haar zelfvertrouwen enorm gegroeid — mede dankzij de lieve pony’s,
+				paarden en de betrokken, enthousiaste instructrices."
+			</blockquote>
+		</div>
+		<p class="quote-author">Grejanne van Kooij</p>
+		<p class="quote-author">Moeder van Pony Club-lid Bente</p>
+	</section>
+
+	<section class="ruiterhuys">
+		<img src="images/ruiterhuys_foto_vrouw.jpg" alt="Een lachende vrouw binnen in het Ruiterhuys ">
+		<p class="schuingedrukt">- Ruiterhuys Groenendaal</p>
+		<h1>In galop naar onze Ruitershop!</h1>
+		<p>Bij Ruiterhuys Groenendaal vind je alles wat je nodig hebt voor jou en je paard. Van rijkleding en
+			accessoires tot hoofdstellen en verzorgingsproducten; wij hebben ons uitgebreide assortiment zorgvuldig
+			samengesteld. Kom langs en laat je adviseren. We helpen je graag verder, zodat jij en je paard optimaal
+			kunnen presteren!</p>
+		<a href="#" class="button-primary">Naar de webshop</a>
+		<a href="#" class="button-secundary">Onze Openingstijden</a>
+	</section>
+
+
+	<section class="café">
+		<img src="images/cafe_foto.jpg" alt="Een borrelplank met frietjes en een bakje mayonaise erop">
+		<p class="schuingedrukt">- Hapje en drankje</p>
+		<h1>Zien we je bij Café Groenendaal?</h1>
+		<p>Na een intensieve rit is er niets beter dan ontspannen in Café Groenendaal. Ons gezellige café is de perfecte
+			plek om bij te komen met een kop koffie, glas wijn of snack. Of je nu ruiter bent of bezoeker, iedereen is
+			welkom om te genieten van de ontspannen sfeer en het uitzicht over onze binnenrijbanen. Wil jij met jouw
+			team vergaderen tussen de paarden? Dat kan in onze kleine kantine; een gezellige vergaderruimte met plek
+			voor maximaal 40 personen.</p>
+		<a href="#" class="button-background">Plan je route</a>
+		<a href="#" class="button-primary">Vergaderruimte boeken</a>
+	</section>
+
+	<!-- Bron: https://www.youtube.com/watch?v=9X1p69BSp-k
+	 Prompt: slider maken html css -->
+	<section>
+		<h2>Het laatste nieuws</h2>
+		<section>
+			<article>
+				<img src="images/foto9.jpeg"
+					alt="Ruiter en bruin paard in groene en blauw wedstrijd uniform en hebben een prijs gewonnen">
+				<h3>Terugblik: Jumping Tolboom 2025</h3>
+				<p> Jumping Tolboom 2025 was opnieuw een groot succes met sport op topniveau en een fantastische sfeer.
+				</p>
+				<a href="#">Lees meer</a>
+			</article>
+			<article>
+				<img src="images/nieuws_foto_slider.jpg"
+					alt="Drie mannelijke ruiters in witte wedstrijd kleding met een open gemaakte fles champagne na een wedstrijd.">
+				<h3>Julie Dijkers wint Happy Athlete Prijs</h3>
+				<p>Tijdens de KNHS Indoorkampioenschappen 2025 heeft Julie Dijkers met Groenendaal’s Melbourne de Hap...
+				</p>
+				<a href="#">Lees meer</a>
+			</article>
+			<article>
+				<img src="images/foto10.jpg" alt="Drie ruiters glimlachend op hun paard">
+				<h3>Green Riders Academy van start</h3>
+				<p>Stal Groenendaal is verheugd de lancering aan te kondigen van de Green Riders Academy, een nieuw
+					en...</p>
+				<a href="#">Lees meer</a>
+			</article>
+		</section>
+		<a href="#" class="button-secundary">Meer nieuws</a>
+	</section>
+
+	<section class="contact-section">
+		<figure class="contact-images">
+			<img src="images/foto_slider6.jpg" alt="Groepsfoto met ruiters en paarden" class="foto-links">
+			<div class="small-images">
+				<img src="images/foto8.jpeg" alt="Ruiter met paard die springen over een hindernis" class="foto-rechts">
+				<img src="images/foto7.jpeg"
+					alt="Ruiter en bruin paard in groene en blauw wedstrijd uniform en hebben een prijs gewonnen"
+					class="foto-rechts">
+					</div>
+		</figure>
+		<h2>Heb je vragen of wil je meer weten over Stal Groenendaal?</h2>
+		<p>We helpen je graag verder! Bel ons, vul het contactformulier in of kom gerust eens langs voor een
+			rondleiding.</p>
+		<form>
+			<input type="text" name="naam" placeholder="Naam" required>
+			<input type="tel" name="telefoon" placeholder="Telefoon" required>
+			<input type="email" name="email" placeholder="E-mailadres" required>
+			<textarea name="bericht" placeholder="Uw bericht" required></textarea>
+			<button type="submit">Verzenden</button>
+		</form>
+	</section>
+
+	<!-- Bron: https://www.youtube.com/watch?v=dK27jWKtJxs
+	   Prompt: 'tabel maken html css' -->
+	<footer>
+		<section>
+			<img src="images/stalgroenendaal_logo.svg" alt="Logo van Stal Groenendaal met een paard en een boom">
+			<p>Zevenhuizerstraat 154</p>
+			<p>371 LD Bunschoten</p>
+			<p>033-4564429</p>
+			<p>manege@stal-groenendaal.nl</p>
+
+			<div class="social-icons">
+				<a href="https://www.facebook.com/stalgroenendaal" target="_blank" aria-label="Facebook">
+					<i class="fa-brands fa-facebook"></i>
+				</a>
+
+				<a href="https://www.instagram.com/stalgroenendaal" target="_blank" aria-label="Instagram">
+					<i class="fa-brands fa-instagram"></i>
+				</a>
+
+				<a href="https://www.youtube.com/@stalgroenendaal2485" target="_blank" aria-label="YouTube">
+					<i class="fa-brands fa-youtube"></i>
+				</a>
+			</div>
+
+			<h3>Navigeer</h3>
+			<ul class="footer-nav">
+				<li><a href="#">Manege</a></li>
+				<li><a href="#">Pension</a></li>
+				<li><a href="#">Events</a></li>
+				<li><a href="#">Over ons</a></li>
+				<li><a href="#">Contact</a></li>
+				<li><a href="#">Inschrijven</a></li>
+				<li><a href="#">Opzeggen</a></li>
+				<li><a href="#">Ruiterhuys</a></li>
+				<li><a href="#">Groenendaal</a></li>
+			</ul>
+
+			<h3>Openingstijden manege</h3>
+			<table>
+				<tr>
+					<td>Maandag</td>
+					<td>08:00 - 22:00</td>
+				</tr>
+				<tr>
+					<td>Dinsdag</td>
+					<td>08:00 - 22:00</td>
+				</tr>
+				<tr>
+					<td>Woensdag</td>
+					<td>08:00 - 22:00</td>
+				</tr>
+				<tr>
+					<td>Donderdag</td>
+					<td>08:00 - 22:00</td>
+				</tr>
+				<tr>
+					<td>Vrijdag</td>
+					<td>08:00 - 22:00</td>
+				</tr>
+				<tr>
+					<td>Zaterdag</td>
+					<td>08:00 - 17:00</td>
+				</tr>
+				<tr>
+					<td>Zondag</td>
+					<td>09:00 - 17:00</td>
+				</tr>
+			</table>
+
+			<h3>Openingstijden Ruiterhuys</h3>
+			<table>
+				<tr>
+					<td>Maandag</td>
+					<td>10:00 - 18:00</td>
+				</tr>
+				<tr>
+					<td>Dinsdag</td>
+					<td>10:00 - 18:00</td>
+				</tr>
+				<tr>
+					<td>Woensdag</td>
+					<td>10:00 - 18:00</td>
+				</tr>
+				<tr>
+					<td>Donderdag</td>
+					<td>10:00 - 18:00</td>
+				</tr>
+				<tr>
+					<td>Vrijdag</td>
+					<td>10:00 - 18:00</td>
+				</tr>
+				<tr>
+					<td>Zaterdag</td>
+					<td>10:00 - 18:00</td>
+				</tr>
+				<tr>
+					<td>Zondag</td>
+					<td>Gesloten</td>
+				</tr>
+			</table>
+		</section>
+
+		<!--bron van chatgpt voor  het maken van de invalid/valid forms -->
+		<a href="https://chatgpt.com/share/69090cc8-d320-8009-9281-32d9f8a3d0cd"></a>
+
+		<section class="contact-form">
+			<h2>Contactformulier</h2>
+			<form>
+				<label for="naam"></label>
+				<input type="text" id="naam" name="naam" placeholder=" Vul je naam in" required>
+
+				<label for="email"></label>
+				<input type="email" id="email" name="email" placeholder="Vul je e-mail in" required>
+
+				<label for="onderwerp"></label>
+				<input type="text" id="onderwerp" name="onderwerp" placeholder="Onderwerp" required>
+
+				<label for="bericht"></label>
+				<textarea id="bericht" name="bericht" rows="6" placeholder="Type je bericht" required></textarea>
+
+				<select id="categorie" name="categorie" required>
+					<option value="">Kies een categorie</option>
+					<option value="vraag">Vraag</option>
+					<option value="feedback">Feedback</option>
+					<option value="anders">Anders</option>
+				</select>
+				<button type="submit">Verzenden</button>
+			</form>
+		</section>
+
+		<nav>
+			<ul>
+				<li><a href="#">Algemene voorwaarden</a></li>
+				<li><a href="/privacybeleleid">Privacybeleleid</a></li>
+				<li><a href="#">Ontwerp en ontwikkeling - cornehuisman</a></li>
+
+			</ul>
+		</nav>
+
+	</footer>
+
+	<script src="scripts/script.js" defer></script>
+</body>
+</html>
